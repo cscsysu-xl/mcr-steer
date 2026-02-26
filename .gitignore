@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local outputs and logs
+outputs/
+*.log
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Experiment artifacts
+*.png
+*.pdf
+*.jsonl
+
+# Optional: keep final json results tracked if needed
+# !results.json
